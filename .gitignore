@@ -1,0 +1,18 @@
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+
+# --- Simulation (C++/CLion) 忽略项 ---
+simulation/.idea/
+simulation/cmake-build-*/
+*.o
+*.obj
+
+# --- Hardware (LTspice) 忽略项 ---
+# 忽略仿真产生的巨量数据文件（Raw Data）
+hardware/*.raw
+hardware/*.log
+hardware/*.op.raw
+hardware/*.net
+# 如果你导出了测试数据
+hardware/*.txt
