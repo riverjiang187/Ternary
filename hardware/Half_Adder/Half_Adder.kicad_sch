@@ -1738,7 +1738,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../T_Mux/T_Mux.kicad_sch"
+		(property "Sheetfile" "../T_Mux/logic/T_Mux_Logic.kicad_sch"
 			(at 88.9 125.0446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1834,7 +1834,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../T_Mux/T_Mux.kicad_sch"
+		(property "Sheetfile" "../T_Mux/logic/T_Mux_Logic.kicad_sch"
 			(at 218.44 88.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1930,7 +1930,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../T_Mux/T_Mux.kicad_sch"
+		(property "Sheetfile" "../T_Mux/logic/T_Mux_Logic.kicad_sch"
 			(at 153.67 88.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2026,7 +2026,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../T_Mux/T_Mux.kicad_sch"
+		(property "Sheetfile" "../T_Mux/logic/T_Mux_Logic.kicad_sch"
 			(at 88.9 88.2146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2122,7 +2122,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../T_Mux/T_Mux.kicad_sch"
+		(property "Sheetfile" "../T_Mux/logic/T_Mux_Logic.kicad_sch"
 			(at 218.44 125.0446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2218,7 +2218,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "../T_Mux/T_Mux.kicad_sch"
+		(property "Sheetfile" "../T_Mux/logic/T_Mux_Logic.kicad_sch"
 			(at 153.67 125.0446 0)
 			(show_name no)
 			(do_not_autoplace no)
