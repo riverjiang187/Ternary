@@ -16,3 +16,6 @@ hardware/*.op.raw
 hardware/*.net
 # 如果你导出了测试数据
 hardware/*.txt
+
+# --- Editor ---
+.vscode/
