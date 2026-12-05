@@ -8,14 +8,14 @@ simulation/cmake-build-*/
 *.o
 *.obj
 
-# --- Hardware (LTspice) 忽略项 ---
-# 忽略仿真产生的巨量数据文件（Raw Data）
-hardware/*.raw
-hardware/*.log
-hardware/*.op.raw
-hardware/*.net
-# 如果你导出了测试数据
-hardware/*.txt
+# --- Hardware / LTspice 忽略项 ---
+# 递归忽略仿真产生的巨量数据文件（Raw Data / Log / Netlist）
+*.raw
+*.op.raw
+*.fft
+ltspice/*.log
+ltspice/*.net
+ltspice/*.txt
 
 # --- Hardware (KiCad) 忽略项 ---
 *-backups/
@@ -24,6 +24,13 @@ hardware/*.txt
 fp-info-cache
 *.kicad_pcb-bak
 *.kicad_sch-bak
+*.000
+*.bak
+*-cache.lib
+*.dsn
+*.ses
 
-# --- Editor ---
+# --- Editor / Scripts ---
 .vscode/
+__pycache__/
+*.pyc

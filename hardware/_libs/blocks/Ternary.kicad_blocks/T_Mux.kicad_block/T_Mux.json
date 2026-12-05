@@ -1,0 +1,5 @@
+{
+  "description": "Balanced Ternary 3-to-1 Multiplexer (T_Mux) core circuit (CD4053B + LM393, +/-5V)",
+  "keywords": "ternary mux t-mux balanced multiplexer cd4053b lm393",
+  "fields": {}
+}
