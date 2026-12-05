@@ -2621,7 +2621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ec9d7ba-7fc2-4a1e-8b85-260da0a39fa7")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR055"
 			(at 137.16 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2717,7 +2717,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR013")
 					(unit 1)
@@ -2779,6 +2779,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR055")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0118")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR076")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR027")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0139")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR097")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2793,7 +2819,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10c9e11d-8673-40e8-b927-ee4bd214130a")
-		(property "Reference" "R2"
+		(property "Reference" "R8"
 			(at 55.88 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,7 +2917,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "R2")
 					(unit 1)
@@ -2953,6 +2979,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "R8")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "R26")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "R14")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "R2")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "R32")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "R20")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2967,7 +3019,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11484fab-257d-45df-b232-3546c8cb1bb4")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR045"
 			(at 81.28 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3063,7 +3115,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR06")
 					(unit 1)
@@ -3125,6 +3177,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR045")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR066")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR011")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0129")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR087")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3139,7 +3217,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25804912-d663-4d64-ad17-a7918b864c00")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR054"
 			(at 132.08 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3235,7 +3313,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR014")
 					(unit 1)
@@ -3297,6 +3375,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR054")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR075")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR026")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0138")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3311,7 +3415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2aed10b2-ab79-4bc9-a397-ebb74541dee7")
-		(property "Reference" "C1"
+		(property "Reference" "C5"
 			(at 105.41 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3411,7 +3515,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "C1")
 					(unit 1)
@@ -3473,6 +3577,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "C5")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "C17")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "C9")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "C1")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "C21")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "C13")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3487,7 +3617,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ecc0b1d-1f6c-4d27-a09b-f8c80fc5d7cb")
-		(property "Reference" "R4"
+		(property "Reference" "R10"
 			(at 62.23 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3585,7 +3715,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "R4")
 					(unit 1)
@@ -3647,6 +3777,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "R10")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "R28")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "R16")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "R4")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "R34")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "R22")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3661,7 +3817,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3dfa50dc-9872-4eb7-ab36-dc9952e04f4a")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR050"
 			(at 128.27 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3758,7 +3914,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR016")
 					(unit 1)
@@ -3820,6 +3976,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR050")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR071")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR022")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0134")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR092")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3834,7 +4016,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4deb7761-c895-4da6-807b-8993500cac14")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 141.8433 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3977,7 +4159,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "U2")
 					(unit 1)
@@ -4039,6 +4221,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "U4")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "U10")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "U6")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "U2")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "U12")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "U8")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4053,7 +4261,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "53dbcabc-3d08-4787-9c2f-5d5aa5d5ee09")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR039"
 			(at 49.53 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4149,7 +4357,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR03")
 					(unit 1)
@@ -4211,6 +4419,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR039")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR060")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR05")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0123")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR081")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4225,7 +4459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5812211a-b4d3-4e09-b11c-363bc27af70c")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR041"
 			(at 53.34 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4322,7 +4556,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR09")
 					(unit 1)
@@ -4384,6 +4618,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR041")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR062")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR07")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0125")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4398,7 +4658,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60bf2ae8-cda2-49e4-8d48-70421536cfce")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR043"
 			(at 62.23 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4495,7 +4755,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR011")
 					(unit 1)
@@ -4557,6 +4817,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR043")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR064")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR09")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0127")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR085")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4571,7 +4857,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "621024e1-5b09-43d1-9c68-572f10305339")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR052"
 			(at 127 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -4667,7 +4953,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR021")
 					(unit 1)
@@ -4729,6 +5015,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR052")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0115")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR073")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR024")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0136")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR094")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4743,7 +5055,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "684519e1-25d8-4d75-8352-52164de217fc")
-		(property "Reference" "C4"
+		(property "Reference" "C8"
 			(at 143.51 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4843,7 +5155,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "C4")
 					(unit 1)
@@ -4905,6 +5217,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "C8")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "C20")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "C12")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "C4")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "C24")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "C16")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4919,7 +5257,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72fbcf70-298d-4f39-8b51-21c557a0c94c")
-		(property "Reference" "R1"
+		(property "Reference" "R7"
 			(at 55.88 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5017,7 +5355,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "R1")
 					(unit 1)
@@ -5079,6 +5417,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "R7")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "R25")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "R13")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "R1")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "R31")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "R19")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5093,7 +5457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "775577ee-75cb-4a66-923f-aa6b44b82a99")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR056"
 			(at 139.7 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -5189,7 +5553,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR022")
 					(unit 1)
@@ -5251,6 +5615,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR056")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0119")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR077")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR028")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0140")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR098")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5265,7 +5655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7a57913b-aa1c-4dc9-829d-992694dff5ca")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR048"
 			(at 114.3 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5361,7 +5751,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR018")
 					(unit 1)
@@ -5423,6 +5813,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR048")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR069")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR020")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0132")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR090")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5437,7 +5853,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e887b21-d391-473b-8f2f-8be4f01ef7fc")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR038"
 			(at 45.72 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5534,7 +5950,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR08")
 					(unit 1)
@@ -5596,6 +6012,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR038")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0101")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR059")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR04")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0122")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5610,7 +6052,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82a18bc0-6588-4c87-9028-f9ee574ca9b0")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR040"
 			(at 49.53 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -5706,7 +6148,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR04")
 					(unit 1)
@@ -5768,6 +6210,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR040")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR061")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR06")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0124")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5782,7 +6250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8601318b-1b52-4765-b2f1-3f585b8e01df")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR058"
 			(at 139.7 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5878,7 +6346,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR012")
 					(unit 1)
@@ -5940,6 +6408,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR058")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0121")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR079")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR030")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0142")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR0100")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -5954,7 +6448,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "861adf22-f7b3-42b9-9c1d-d02fd5f29beb")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 48.26 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6070,7 +6564,7 @@
 					(unit 2)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "U1")
 					(unit 2)
@@ -6132,6 +6626,32 @@
 					(unit 2)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "U3")
+					(unit 2)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "U9")
+					(unit 2)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "U5")
+					(unit 2)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "U1")
+					(unit 2)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "U11")
+					(unit 2)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "U7")
+					(unit 2)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6146,7 +6666,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92175324-1bd1-4804-96cf-6d1414314d51")
-		(property "Reference" "R3"
+		(property "Reference" "R9"
 			(at 62.23 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,7 +6764,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "R3")
 					(unit 1)
@@ -6306,6 +6826,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "R9")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "R27")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "R15")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "R3")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "R33")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "R21")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6320,7 +6866,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9432cf7c-4e31-406c-affa-2e954a6764e7")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR053"
 			(at 127 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6416,7 +6962,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR023")
 					(unit 1)
@@ -6478,6 +7024,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR053")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR074")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR025")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0137")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR095")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6492,7 +7064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a7967b25-c9a7-4b94-bd80-7466e7972487")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR042"
 			(at 62.23 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -6589,7 +7161,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR010")
 					(unit 1)
@@ -6651,6 +7223,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR042")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR063")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR08")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0126")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6665,7 +7263,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8c9575c-8de6-45e3-9087-b465dc767143")
-		(property "Reference" "C2"
+		(property "Reference" "C6"
 			(at 118.11 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6765,7 +7363,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "C2")
 					(unit 1)
@@ -6827,6 +7425,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "C6")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "C18")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "C10")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "C2")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "C22")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "C14")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -6841,7 +7465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "adf3d789-e7d1-44c9-823f-7cec1ff158d0")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR044"
 			(at 81.28 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6937,7 +7561,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR05")
 					(unit 1)
@@ -6999,6 +7623,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR044")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR065")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR010")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0128")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7013,7 +7663,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae0b09b1-929e-4b77-9947-b95f4ff757bd")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR051"
 			(at 128.27 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7110,7 +7760,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR015")
 					(unit 1)
@@ -7172,6 +7822,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR051")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR072")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR023")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0135")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7186,7 +7862,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8c11c1d-681c-447e-bcbf-41e94543b7cb")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR049"
 			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7282,7 +7958,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR020")
 					(unit 1)
@@ -7344,6 +8020,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR049")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR070")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR021")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0133")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR091")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7358,7 +8060,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c9ea45f4-455e-4c4c-96fe-222c67eeb8e8")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 48.26 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7474,7 +8176,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "U1")
 					(unit 1)
@@ -7536,6 +8238,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "U3")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "U9")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "U5")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "U1")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "U11")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "U7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7550,7 +8278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4219cd1-c939-4194-b2c9-c7f761c8001f")
-		(property "Reference" "R6"
+		(property "Reference" "R12"
 			(at 74.93 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7648,7 +8376,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "R6")
 					(unit 1)
@@ -7710,6 +8438,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "R12")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "R30")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "R18")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "R6")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "R36")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "R24")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7724,7 +8478,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d54ae384-bc99-41a0-96a1-a1950b8c20bb")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR047"
 			(at 101.6 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -7820,7 +8574,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR019")
 					(unit 1)
@@ -7882,6 +8636,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR047")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR068")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR019")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0131")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR089")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -7896,7 +8676,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f12abd23-c64d-42fa-8389-997ab569a15a")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR046"
 			(at 101.6 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -7992,7 +8772,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR017")
 					(unit 1)
@@ -8054,6 +8834,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR046")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR067")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR018")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0130")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR088")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8068,7 +8874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2ac1192-4275-4505-92b5-c9114bed2b88")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR057"
 			(at 139.7 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8164,7 +8970,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "#PWR024")
 					(unit 1)
@@ -8226,6 +9032,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "#PWR057")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "#PWR0120")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "#PWR078")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "#PWR029")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "#PWR0141")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "#PWR099")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8240,7 +9072,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2f0b293-8c42-4757-82f9-714f8600ce57")
-		(property "Reference" "C3"
+		(property "Reference" "C7"
 			(at 130.81 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8340,7 +9172,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "C3")
 					(unit 1)
@@ -8402,6 +9234,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "C7")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "C19")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "C11")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "C3")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "C23")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "C15")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8416,7 +9274,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa5f7aaa-8ad8-46aa-a55b-c64df2fc14e7")
-		(property "Reference" "R5"
+		(property "Reference" "R11"
 			(at 74.93 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8514,7 +9372,7 @@
 					(unit 1)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "R5")
 					(unit 1)
@@ -8576,6 +9434,32 @@
 					(unit 1)
 				)
 			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "R11")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "R29")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "R17")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "R5")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "R35")
+					(unit 1)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "R23")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8590,7 +9474,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff1d32b5-143f-4045-9f1f-5226b2755725")
-		(property "Reference" "U1"
+		(property "Reference" "U3"
 			(at 49.53 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8706,7 +9590,7 @@
 					(unit 3)
 				)
 			)
-			(project "Half_Adder"
+			(project "Half_Adder_Logic"
 				(path "/89c45147-9e3e-4ab8-85c1-7ba515c6c2d7/0baec16c-62df-48fe-953c-94d94aabe610"
 					(reference "U1")
 					(unit 3)
@@ -8765,6 +9649,32 @@
 				)
 				(path "/d9bdcd8a-0065-4ebe-817d-6f46132d21d8/5c05c481-0c07-4b44-91c4-67903d1e6766/f85c05b5-7e68-42b8-b260-2f53968e8972"
 					(reference "U301")
+					(unit 3)
+				)
+			)
+			(project "Half_Adder_PCB"
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/0baec16c-62df-48fe-953c-94d94aabe610"
+					(reference "U3")
+					(unit 3)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/552b4fa6-83f3-4dce-8b02-5b8bc69884e1"
+					(reference "U9")
+					(unit 3)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/66804ee6-f4b4-4f5a-946d-cffd2cbb2e14"
+					(reference "U5")
+					(unit 3)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1"
+					(reference "U1")
+					(unit 3)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/a0d34d8d-d0b7-4790-88b7-aad1d89d176f"
+					(reference "U11")
+					(unit 3)
+				)
+				(path "/fefe4644-19ce-449c-ac2d-2f66156b217e/0e28a2fa-a807-4c84-82b8-5454645f9aa6/d44410a5-eb10-4dc5-abe4-b27804198e38"
+					(reference "U7")
 					(unit 3)
 				)
 			)

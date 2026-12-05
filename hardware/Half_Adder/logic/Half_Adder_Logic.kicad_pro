@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Half_Adder.kicad_pro",
+    "filename": "Half_Adder_Logic.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -656,8 +656,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Half_Adder.kicad_sch",
-        "name": "Half_Adder",
+        "filename": "Half_Adder_Logic.kicad_sch",
+        "name": "Half_Adder_Logic",
         "uuid": "89c45147-9e3e-4ab8-85c1-7ba515c6c2d7"
       }
     ],
@@ -667,7 +667,7 @@
   "sheets": [
     [
       "89c45147-9e3e-4ab8-85c1-7ba515c6c2d7",
-      "Half_Adder"
+      "Half_Adder_Logic"
     ],
     [
       "92ed63c6-bf24-4bda-bdd8-d0fa5ff116f1",

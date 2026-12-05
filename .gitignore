@@ -17,5 +17,13 @@ hardware/*.net
 # 如果你导出了测试数据
 hardware/*.txt
 
+# --- Hardware (KiCad) 忽略项 ---
+*-backups/
+*.kicad_prl
+~*.lck
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
 # --- Editor ---
 .vscode/
