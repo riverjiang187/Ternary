@@ -40,7 +40,8 @@ hardware/<Board>/
 ├── <Board>.kicad_pcb               # PCB 版图文件
 ├── design-block-lib-table          # 自动关联 ../_libs/blocks/Ternary.kicad_blocks
 ├── sheets/                         # 仅属本工程的层次子图（绝对不使用 ../ 跨工程引用）
-└── doc/                            # 预留：存放本板连线图、真值表、测试记录等
+├── doc/                            # 预留：存放本板连线图、真值表、测试记录等
+└── fab/                            # 打板与采购文件（通用 Gerber+钻孔 ZIP、标准 BOM/CPL CSV）
 ```
 
 ---
