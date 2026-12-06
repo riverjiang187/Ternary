@@ -17,7 +17,8 @@ Ternary/
     │   │   ├── STI_Gate_Core.kicad_sch
     │   │   ├── Min_Gate_Core.kicad_sch
     │   │   ├── Max_Gate_Core.kicad_sch
-    │   │   └── Half_Adder_Core.kicad_sch
+    │   │   ├── Half_Adder_Core.kicad_sch
+    │   │   └── Full_Adder_Core.kicad_sch
     │   ├── blocks/                 # KiCad 10 原生 Design Blocks 库（原理图 + PCB 片段）
     │   │   └── Ternary.kicad_blocks/
     │   │       └── T_Mux.kicad_block/
@@ -28,7 +29,7 @@ Ternary/
     ├── Min_Gate/                   # 三进制与门（MIN）
     ├── Max_Gate/                   # 三进制或门（MAX）
     ├── Half_Adder/                 # 三进制半加器
-    └── Full_Adder/                 # 三进制全加器（开发中）
+    └── Full_Adder/                 # 三进制全加器
 ```
 
 每个板卡目录都是**100% 自包含的独立 KiCad 工程**：

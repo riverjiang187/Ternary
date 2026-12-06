@@ -1,0 +1,726 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ff1e6803-8363-5200-b825-672c4043ec50")
+	(paper "A4")
+	(lib_symbols
+		(symbol "power:GND"
+				(power global)
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "#PWR"
+					(at 0 -6.35 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "GND"
+					(at 0 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "global power"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "GND_0_1"
+					(polyline
+						(pts
+							(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "GND_1_1"
+					(pin power_in line
+						(at 0 0 270)
+						(length 0)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+	)
+	(sheet
+		(at 76.20 60.96)
+		(size 43.18 25.40)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "968581c2-1ded-5cb9-a98d-23f8abbfb178")
+		(property "Sheetname" "HA_1"
+			(at 76.20 60.2484 0)
+			(show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "Half_Adder_Core.kicad_sch"
+			(at 76.20 86.9446 0)
+			(show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "Carry" input
+			(at 76.20 63.50 180)
+			(uuid "f1fa2226-12a7-5929-8c2a-af921113c7c0")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_A" input
+			(at 76.20 66.04 180)
+			(uuid "e62d0f91-783e-519e-909b-534f78170b72")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_B" input
+			(at 76.20 68.58 180)
+			(uuid "be36046f-d798-5fe6-8977-e9899a34f811")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "SUM" input
+			(at 76.20 71.12 180)
+			(uuid "86fab7b7-c4bd-572a-9b5c-c9caf1c66ea2")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+	)
+	(wire
+		(pts
+			(xy 68.58 63.50) (xy 76.20 63.50)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd656c10-065c-5bc6-a209-a711b567fde9")
+	)
+	(label "HA1_Carry"
+		(at 68.58 63.50 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "63253bd1-2a91-5117-96d1-add6e59cbb4b")
+	)
+	(wire
+		(pts
+			(xy 68.58 66.04) (xy 76.20 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ca3fc88-0765-5d4e-9e78-0869769a236c")
+	)
+	(hierarchical_label "IN_A"
+		(shape input)
+		(at 68.58 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8f413299-e047-5d41-a1bb-5c4b159b4f0c")
+	)
+	(wire
+		(pts
+			(xy 68.58 68.58) (xy 76.20 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e273dc9-7d40-5ab7-8577-253cf3822450")
+	)
+	(hierarchical_label "IN_B"
+		(shape input)
+		(at 68.58 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "88fc6e2b-531c-56d2-8489-0d10f9a1a1bf")
+	)
+	(wire
+		(pts
+			(xy 68.58 71.12) (xy 76.20 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34fa7e40-edd3-504e-9af6-10210d928c13")
+	)
+	(label "HA1_SUM"
+		(at 68.58 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1a0fb3d3-2442-53c4-add9-f4b6a0d6f870")
+	)
+	(sheet
+		(at 162.56 60.96)
+		(size 43.18 25.40)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "180336a4-da93-5607-8b03-330cac3ce4a6")
+		(property "Sheetname" "HA_2"
+			(at 162.56 60.2484 0)
+			(show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "Half_Adder_Core.kicad_sch"
+			(at 162.56 86.9446 0)
+			(show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "Carry" input
+			(at 162.56 63.50 180)
+			(uuid "a339054c-adb2-5bec-9c6f-dad34361ae14")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_A" input
+			(at 162.56 66.04 180)
+			(uuid "63fef7c5-9cad-5dee-9be8-8b7bdec8be4c")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_B" input
+			(at 162.56 68.58 180)
+			(uuid "c84d1a00-7516-5e8e-a01f-98008856b13b")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "SUM" input
+			(at 162.56 71.12 180)
+			(uuid "f7b60d86-eb8c-5557-9f58-5bfaf62f5a3c")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+	)
+	(wire
+		(pts
+			(xy 154.94 63.50) (xy 162.56 63.50)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55289130-4391-5bf3-baf8-f09b8ee4aaf5")
+	)
+	(label "HA2_Carry"
+		(at 154.94 63.50 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fa56e591-dbdb-5d7b-9585-9b9a616cd7fc")
+	)
+	(wire
+		(pts
+			(xy 154.94 66.04) (xy 162.56 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5fa17a0-cc45-55d4-b556-82d30cb98bbf")
+	)
+	(label "HA1_SUM"
+		(at 154.94 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "12b5b452-e2d5-5911-958b-85df6204a049")
+	)
+	(wire
+		(pts
+			(xy 154.94 68.58) (xy 162.56 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddd52c17-ce8b-5577-8dab-6a8a058179cd")
+	)
+	(hierarchical_label "C_IN"
+		(shape input)
+		(at 154.94 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "63ce8c7a-8d93-54da-b284-69f000145683")
+	)
+	(wire
+		(pts
+			(xy 154.94 71.12) (xy 162.56 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "369cff39-8f65-5fe5-9cb4-58c0250861ae")
+	)
+	(hierarchical_label "SUM"
+		(shape input)
+		(at 154.94 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3743db07-873b-5da6-832a-856192e3e9df")
+	)
+	(sheet
+		(at 76.20 106.68)
+		(size 43.18 25.40)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "57d794de-eb53-54aa-bb97-a66af492360f")
+		(property "Sheetname" "MUX_CM1"
+			(at 76.20 105.9684 0)
+			(show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "T_Mux_Core.kicad_sch"
+			(at 76.20 132.6646 0)
+			(show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "IN" input
+			(at 76.20 109.22 180)
+			(uuid "0e614693-d8b5-5481-872c-7faa17d5a13a")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_N" input
+			(at 76.20 111.76 180)
+			(uuid "98b6aeea-d199-5dcc-ab24-a570c08641ef")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_P" input
+			(at 76.20 114.30 180)
+			(uuid "dc4cf23c-5b1e-50f8-8630-1b0801607459")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_Z" input
+			(at 76.20 116.84 180)
+			(uuid "6b1fe8b5-20fd-57ec-91bb-7829d23861ec")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "OUT" input
+			(at 76.20 119.38 180)
+			(uuid "c30a517e-7fad-57be-9567-a85815a17a11")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+	)
+	(wire
+		(pts
+			(xy 68.58 109.22) (xy 76.20 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3320eba-62f6-55c5-bd2f-971b80df0ad8")
+	)
+	(label "HA2_Carry"
+		(at 68.58 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc5af699-0d9d-5c2b-9994-e4ad0b4dc3e3")
+	)
+	(wire
+		(pts
+			(xy 68.58 111.76) (xy 76.20 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d326afad-517b-5e91-892f-a99e3ba3ef2f")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 68.58 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4311405f-c703-57b2-b694-79df44a0437a")
+		(property "Reference" "#PWR0101"
+			(at 72.39 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 64.77 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify right))
+		)
+		(property "Footprint" ""
+			(at 68.58 111.76 0) (hide yes) (show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 68.58 111.76 0) (hide yes) (show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 68.58 111.76 0) (hide yes) (show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "40217396-ca56-5845-9cbe-c871b48c5532"))
+	)
+	(wire
+		(pts
+			(xy 68.58 114.30) (xy 76.20 114.30)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4af3d806-330d-55d6-bdca-a088714ed608")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 68.58 114.30 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b93b9f85-3931-5889-856a-e1827ec74b5b")
+		(property "Reference" "#PWR0102"
+			(at 72.39 114.30 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "GND"
+			(at 64.77 114.30 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify right))
+		)
+		(property "Footprint" ""
+			(at 68.58 114.30 0) (hide yes) (show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 68.58 114.30 0) (hide yes) (show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" ""
+			(at 68.58 114.30 0) (hide yes) (show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1" (uuid "b7bb209a-7c78-5d8c-b138-c6826faa83ca"))
+	)
+	(wire
+		(pts
+			(xy 68.58 116.84) (xy 76.20 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47e6c50a-c0c1-579a-b674-8dbe969eac07")
+	)
+	(label "HA1_Carry"
+		(at 68.58 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "169bb7b3-01f4-590c-a456-65be19556dbe")
+	)
+	(wire
+		(pts
+			(xy 68.58 119.38) (xy 76.20 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41207da0-55ac-5600-a77b-d5575bac7cf8")
+	)
+	(label "CM1_OUT"
+		(at 68.58 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "14ce65fa-c680-5f9a-83f6-24cd556be223")
+	)
+	(sheet
+		(at 162.56 106.68)
+		(size 43.18 25.40)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.1524) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "1efee8a9-5f2c-5ee5-8173-ce05d0681d3d")
+		(property "Sheetname" "MUX_Cout"
+			(at 162.56 105.9684 0)
+			(show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left bottom))
+		)
+		(property "Sheetfile" "T_Mux_Core.kicad_sch"
+			(at 162.56 132.6646 0)
+			(show_name no) (do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left top))
+		)
+		(pin "IN" input
+			(at 162.56 109.22 180)
+			(uuid "1c8783fe-d60d-570b-8464-5626d1a78a38")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_N" input
+			(at 162.56 111.76 180)
+			(uuid "a6811709-763d-5926-a024-4b651f599bab")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_P" input
+			(at 162.56 114.30 180)
+			(uuid "01007bd7-f610-5a14-8923-82f7943a3e12")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "IN_Z" input
+			(at 162.56 116.84 180)
+			(uuid "2ccd7cb3-8691-5413-b413-8edf53b1471d")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "OUT" input
+			(at 162.56 119.38 180)
+			(uuid "ffe2aa48-a855-574f-82f4-87f4666cbaa6")
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+	)
+	(wire
+		(pts
+			(xy 154.94 109.22) (xy 162.56 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a8e1d41-6a0e-5103-815c-f8b961473381")
+	)
+	(label "HA1_Carry"
+		(at 154.94 109.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4209fc83-882a-5f5c-9f29-bcffe5596f07")
+	)
+	(wire
+		(pts
+			(xy 154.94 111.76) (xy 162.56 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80a87fe8-2f1a-59af-a5a0-3e32af57316a")
+	)
+	(label "CM1_OUT"
+		(at 154.94 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "951b6205-9727-5b67-9324-1649c145d3e9")
+	)
+	(wire
+		(pts
+			(xy 154.94 114.30) (xy 162.56 114.30)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab11b6c0-ccca-5255-9f19-7dc3a87db2a6")
+	)
+	(label "CM1_OUT"
+		(at 154.94 114.30 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "889a4120-b7af-5358-9ad5-021716f7efc6")
+	)
+	(wire
+		(pts
+			(xy 154.94 116.84) (xy 162.56 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce15033c-66f0-5c2a-87c3-faf21f87cd89")
+	)
+	(label "HA2_Carry"
+		(at 154.94 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f290b4c5-018a-55b4-8422-dcea4334b2df")
+	)
+	(wire
+		(pts
+			(xy 154.94 119.38) (xy 162.56 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2042178e-619a-5b7c-bf38-fbfeda49a6f8")
+	)
+	(hierarchical_label "C_OUT"
+		(shape input)
+		(at 154.94 119.38 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b539b828-8fb9-5d87-84d2-689bea657eb4")
+	)
+	(embedded_fonts no)
+)
