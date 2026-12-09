@@ -596,7 +596,123 @@
 			)
 			(embedded_fonts no)
 		)
-	)
+
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		)
 	(wire
 		(pts
 			(xy 144.78 81.28) (xy 152.4 81.28)
@@ -629,7 +745,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 140.97 50.8 270)
+		(at 156.21 50.8 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -640,7 +756,7 @@
 		(fields_autoplaced yes)
 		(uuid "11167353-bfb0-45b6-9281-3b8009e0add2")
 		(property "Reference" "#PWR01"
-			(at 137.16 50.8 0)
+			(at 152.4 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -651,7 +767,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 144.78 50.7999 90)
+			(at 160.02 50.7999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -662,7 +778,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 50.8 0)
+			(at 156.21 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -673,7 +789,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 50.8 0)
+			(at 156.21 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -684,7 +800,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 140.97 50.8 0)
+			(at 156.21 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -708,7 +824,7 @@
 	)
 	(symbol
 		(lib_id "power:-5V")
-		(at 140.97 53.34 270)
+		(at 166.37 53.34 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -719,7 +835,7 @@
 		(fields_autoplaced yes)
 		(uuid "646df92c-7018-46e4-898a-898a2745860e")
 		(property "Reference" "#PWR02"
-			(at 137.16 53.34 0)
+			(at 162.56 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -730,7 +846,7 @@
 			)
 		)
 		(property "Value" "-5V"
-			(at 144.78 53.3399 90)
+			(at 170.18 53.3399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -741,7 +857,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 53.34 0)
+			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -752,7 +868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 53.34 0)
+			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -763,7 +879,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"-5V\""
-			(at 140.97 53.34 0)
+			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -797,7 +913,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74e4f829-c075-46c9-ab46-faa34fc5ec80")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 136.525 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -862,7 +978,7 @@
 		(instances
 			(project "Min_Gate"
 				(path "/d3fa4c9c-f426-4fdd-8e35-06fe126c109f"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -880,7 +996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85a54655-44be-439e-b765-d85f3b160e6e")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 140.335 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -945,7 +1061,7 @@
 		(instances
 			(project "Min_Gate"
 				(path "/d3fa4c9c-f426-4fdd-8e35-06fe126c109f"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -953,7 +1069,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 140.97 55.88 90)
+		(at 156.21 55.88 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -964,7 +1080,7 @@
 		(fields_autoplaced yes)
 		(uuid "94093d7b-d412-42ec-932d-12f287a2f9c3")
 		(property "Reference" "#PWR03"
-			(at 147.32 55.88 0)
+			(at 162.56 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -975,7 +1091,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 144.78 55.8799 90)
+			(at 160.02 55.8799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -986,7 +1102,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 55.88 0)
+			(at 156.21 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -997,7 +1113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 55.88 0)
+			(at 156.21 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1008,7 +1124,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 140.97 55.88 0)
+			(at 156.21 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1102,6 +1218,321 @@
 			(project "Min_Gate"
 				(path "/d3fa4c9c-f426-4fdd-8e35-06fe126c109f"
 					(page "2")
+				)
+			)
+		)
+	)
+	(junction
+		(at 148.59 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29e5828c-c53f-5db4-972b-9462475639ca")
+	)
+	(junction
+		(at 161.29 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ba6093e-1b76-5a6d-b295-7be8285c24ce")
+	)
+	(junction
+		(at 148.59 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fff9dcf5-50c9-5e66-9b10-a7b84269d1c5")
+	)
+	(wire
+		(pts
+			(xy 140.97 50.8) (xy 156.21 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9641ac62-278f-5d94-af2b-e22a9ab4523c")
+	)
+	(wire
+		(pts
+			(xy 140.97 55.88) (xy 156.21 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ec09a95-3a91-5f65-a7a5-ee0590762b5d")
+	)
+	(wire
+		(pts
+			(xy 140.97 53.34) (xy 166.37 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86bdc9e5-d6ae-5620-a8bb-6a26858fcb12")
+	)
+	(wire
+		(pts
+			(xy 148.59 50.8) (xy 148.59 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eddd2c5-e139-5eea-aab6-e0c404d321be")
+	)
+	(wire
+		(pts
+			(xy 148.59 55.88) (xy 148.59 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce0dec17-3fc4-5f4a-b079-d0d676b400e3")
+	)
+	(wire
+		(pts
+			(xy 161.29 53.34) (xy 161.29 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71f8d42a-8095-594b-9b00-07c230e2a0b9")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 148.59 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2a2c4ff-3485-5bf3-982c-5d5d0dfbba6f")
+		(property "Reference" "#FLG01"
+			(at 148.59 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 148.59 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e74075c7-85e2-5858-985f-d141d07d7145")
+		)
+		(instances
+			(project "Min_Gate"
+				(path "/d3fa4c9c-f426-4fdd-8e35-06fe126c109f"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 161.29 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2bfa17d-32b1-5815-822d-b89636454a73")
+		(property "Reference" "#FLG02"
+			(at 161.29 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 161.29 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 161.29 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d79a3366-2e36-5c10-9352-1d570914b68e")
+		)
+		(instances
+			(project "Min_Gate"
+				(path "/d3fa4c9c-f426-4fdd-8e35-06fe126c109f"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 148.59 59.69 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "de4eb8d5-8e1a-5d65-bad3-831f815da89f")
+		(property "Reference" "#FLG03"
+			(at 148.59 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 148.59 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 148.59 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e841f99-333d-57a9-8dbb-7d08fe3862ff")
+		)
+		(instances
+			(project "Min_Gate"
+				(path "/d3fa4c9c-f426-4fdd-8e35-06fe126c109f"
+					(reference "#FLG03")
+					(unit 1)
 				)
 			)
 		)
